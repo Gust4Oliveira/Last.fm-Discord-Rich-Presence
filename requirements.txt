@@ -1,3 +1,4 @@
-pypresence
+https://github.com/qwertyquerty/pypresence/archive/master.zip # pypresence development branch
 pylast
 pystray
+asyncio
